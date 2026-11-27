@@ -17,6 +17,8 @@ Generated:    2026-06-30T07:22:44.892760Z
 
 ✉️ **Questions about this example, or need one shaped for your organization?** Write to [intentarcha@gmail.com](mailto:intentarcha@gmail.com?subject=AWS-EU-Enterprise-Example) — questions, corrections and requests are all welcome.
 
+🏢 **Want Merlin Studio inside your own Google Cloud?** It can be installed in your organization's own GCP environment. Write to [intentarcha@gmail.com](mailto:intentarcha@gmail.com?subject=Merlin%20Studio%20in%20our%20own%20Google%20Cloud) to arrange it.
+
 Profile: **ADVANCED**
 Compliance: **GDPR, EUCS, NIS2**
 
@@ -222,5 +224,7 @@ See **DEPLOYMENT_GUIDE.md** for the deploy-and-verify runbook tailored to each o
 ---
 
 ✉️ Questions or feedback: [intentarcha@gmail.com](mailto:intentarcha@gmail.com?subject=AWS-EU-Enterprise-Example)
+
+🏢 Merlin Studio can be installed in your own Google Cloud environment — [intentarcha@gmail.com](mailto:intentarcha@gmail.com?subject=Merlin%20Studio%20in%20our%20own%20Google%20Cloud).
 
 ⭐ If this saved you time, a star helps others find it.
